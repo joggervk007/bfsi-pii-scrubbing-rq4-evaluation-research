@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+project-*.json
+.venv/
+work/
+work_full/
+handoff/
+__pycache__/
